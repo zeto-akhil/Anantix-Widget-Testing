@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore | My Account</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">TechStore</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Products</a>
+        <span class="welcome-text">Welcome back, Jane!</span>
+        <a href="index.html" class="btn btn-outline">Logout</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>My Account Dashboard</h1>
+        <p>Manage your orders, returns, and account settings.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Recent Orders</h2>
+        <table class="order-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Item</th>
+              <th>Status</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#ORD-4921</td>
+              <td>June 28, 2026</td>
+              <td>SonicPods Pro</td>
+              <td><span class="status delivered">Delivered</span></td>
+              <td>$199.00</td>
+            </tr>
+            <tr>
+              <td>#ORD-4855</td>
+              <td>May 15, 2026</td>
+              <td>QuantumX Laptop</td>
+              <td><span class="status delivered">Delivered</span></td>
+              <td>$1,299.00</td>
+            </tr>
+            <tr>
+              <td>#ORD-5102</td>
+              <td>July 05, 2026</td>
+              <td>Aura 4K Monitor</td>
+              <td><span class="status shipped">Shipped</span></td>
+              <td>$450.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="content-section bg-light">
+        <h2>Account Details</h2>
+        <p><strong>Name:</strong> Jane Doe</p>
+        <p><strong>Email:</strong> jane.doe@example.com</p>
+        <p>
+          <strong>Shipping Address:</strong> 123 Tech Lane, Silicon Valley, CA
+          94025
+        </p>
+        <p><strong>Membership Tier:</strong> Gold (Free Expedited Shipping)</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 TechStore Inc. All rights reserved.</p>
+    </footer>
+
+    <script
+      src="http://localhost:3000/widget.js"
+      data-id="9158591c-3871-4510-b961-80894112932d"
+      data-token="ANT-748586c6-c0a8-4f67-9369-702b4f475ac41783407305294"
+      data-user-info='{"type":"logged-in","id":"USR_88492","name":"Jane Doe","email":"jane.doe@example.com"}'
+      defer
+    ></script>
+  </body>
+</html>
